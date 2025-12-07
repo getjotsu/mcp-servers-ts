@@ -1,0 +1,1 @@
+{"root":["./test/worker-configuration.d.ts","./test/src/index.ts","./test-oauth/worker-configuration.d.ts","./test-oauth/src/github-handler.ts","./test-oauth/src/index.ts","./test-oauth/src/utils.ts","./test-oauth/src/workers-oauth-utils.ts"],"errors":true,"version":"5.9.3"}

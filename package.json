@@ -1,0 +1,23 @@
+{
+    "name": "mcp-servers",
+    "private": true,
+    "version": "1.0.0",
+    "workspaces": [
+        "test",
+        "test-oauth"
+    ],
+    "scripts": {
+        "build": "tsc -b",
+        "clean": "tsc -b --clean",
+        "test": "npm -ws test"
+    },
+    "dependencies": {
+        "zod": "^3.25.76"
+    },
+    "devDependencies": {
+        "@types/node": "^24.10.0",
+        "prettier": "^3.6.2",
+        "typescript": "5.9.3",
+        "wrangler": "^4.46.0"
+    }
+}

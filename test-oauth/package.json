@@ -1,0 +1,23 @@
+{
+    "name": "test-oauth",
+    "version": "0.0.1",
+    "private": true,
+    "scripts": {
+        "deploy": "wrangler deploy",
+        "dev": "wrangler dev",
+        "start": "wrangler dev",
+        "cf-typegen": "wrangler types",
+        "type-check": "tsc --noEmit"
+    },
+    "dependencies": {
+        "@cloudflare/workers-oauth-provider": "^0.0.13",
+        "@modelcontextprotocol/sdk": "^1.24.3",
+        "agents": "^0.2.19",
+        "hono": "^4.10.4",
+        "just-pick": "^4.2.0",
+        "marked": "^17.0.1",
+        "octokit": "^5.0.4",
+        "workers-mcp": "^0.0.13",
+        "zod": "^3.25.76"
+    }
+}
